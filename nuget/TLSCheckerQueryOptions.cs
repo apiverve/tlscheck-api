@@ -11,7 +11,7 @@ namespace APIVerve.API.TLSChecker
     public class TLSCheckerQueryOptions
     {
         /// <summary>
-        /// The domain to check the TLS/SSL configuration for
+        /// The host to check the TLS/SSL configuration for. It is probed exactly as given, so www.example.com and example.com are checked separately; a scheme or path is dropped
         /// </summary>
         [JsonProperty("domain")]
         public string Domain { get; set; }
