@@ -34,7 +34,10 @@ paths:
           schema:
             type: string
           required: true
-          description: The domain to check the TLS/SSL configuration for
+          description: >-
+            The host to check the TLS/SSL configuration for. It is probed
+            exactly as given, so www.example.com and example.com are checked
+            separately; a scheme or path is dropped
           example: amazon.com
         - name: port
           in: query
