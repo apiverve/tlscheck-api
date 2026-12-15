@@ -69,6 +69,7 @@ class TlscheckData {
   String? riskLevel;
   String? grade;
   List<dynamic>? gradeReasons;
+  List<dynamic>? inconclusiveVersions;
 
   TlscheckData({
     this.domain,
@@ -84,6 +85,7 @@ class TlscheckData {
     this.riskLevel,
     this.grade,
     this.gradeReasons,
+    this.inconclusiveVersions,
   });
 
   factory TlscheckData.fromJson(Map<String, dynamic> json) => TlscheckData(
@@ -100,6 +102,7 @@ class TlscheckData {
       riskLevel: json['riskLevel'],
       grade: json['grade'],
       gradeReasons: (json['gradeReasons'] as List?)?.cast<dynamic>(),
+      inconclusiveVersions: (json['inconclusiveVersions'] as List?)?.cast<dynamic>(),
     );
 }
 

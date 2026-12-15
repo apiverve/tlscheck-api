@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_tlscheck: ^1.2.7
+  apiverve_tlscheck: ^1.2.8
 ```
 
 Then run:
@@ -70,7 +70,8 @@ void main() async {
     "riskScore": 0,
     "riskLevel": "low",
     "grade": "A+",
-    "gradeReasons": []
+    "gradeReasons": [],
+    "inconclusiveVersions": []
   }
 }
 ```
