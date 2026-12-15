@@ -392,7 +392,8 @@ using (var apiClient = new TLSCheckerAPIClient("[YOUR_API_KEY]"))
     "riskScore": 0,
     "riskLevel": "low",
     "grade": "A+",
-    "gradeReasons": []
+    "gradeReasons": [],
+    "inconclusiveVersions": []
   }
 }
 ```

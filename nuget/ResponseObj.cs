@@ -70,6 +70,9 @@ namespace APIVerve.API.TLSChecker
 
         [JsonProperty("gradeReasons")]
         public object[] GradeReasons { get; set; }
+
+        [JsonProperty("inconclusiveVersions")]
+        public object[] InconclusiveVersions { get; set; }
     }
 
     public partial class Premium
