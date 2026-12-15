@@ -89,7 +89,8 @@ $client = new Client(
     "riskScore": 0,
     "riskLevel": "low",
     "grade": "A+",
-    "gradeReasons": []
+    "gradeReasons": [],
+    "inconclusiveVersions": []
   }
 }
 ```
