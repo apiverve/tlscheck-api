@@ -4,6 +4,6 @@ require_relative "apiverve_tlscheck/client"
 
 module APIVerve
   module Tlscheck
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
