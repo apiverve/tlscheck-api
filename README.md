@@ -229,7 +229,8 @@ A real response from the TLS Checker API:
     "riskScore": 0,
     "riskLevel": "low",
     "grade": "A+",
-    "gradeReasons": []
+    "gradeReasons": [],
+    "inconclusiveVersions": []
   }
 }
 ```
